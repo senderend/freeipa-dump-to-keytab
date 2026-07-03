@@ -1,0 +1,15 @@
+source_material=krbPrincipalKey+krbMKey
+nthash_used=no
+cracking_used=no
+principal=severian@URTH.DOMAIN
+target_dn=uid=severian,cn=users,cn=accounts,dc=urth,dc=domain
+principal_kvno=8
+principal_mkvno=1
+mkey_kvno=1
+mkey_enctype=20
+encrypted_enctypes=20,19,18,17
+decrypt enctype=20 result=ok key_len=32
+decrypt enctype=19 result=ok key_len=16
+decrypt enctype=18 result=ok key_len=32
+decrypt enctype=17 result=ok key_len=16
+keytab_created=keytabs/severian@URTH.DOMAIN.keytab

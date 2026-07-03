@@ -1,0 +1,31 @@
+# Python packaging
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secret or credential-bearing operator artifacts
+*.keytab
+*.ccache
+*.kirbi
+*.env
+*.env.*
+*.dump
+*.ldif
+*-dump.txt
+keytabs/
+metadata/
+ccaches/
+scratch/
+
+# Local editor and OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~

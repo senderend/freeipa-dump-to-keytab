@@ -1,0 +1,11 @@
+FreeIPA key material inventory
+Input format: ipasync
+Entries scanned: 650
+Master key records: 1
+Keyed principals: 48
+Keytabs written: 0 (inventory only; use -o DIR to write all, or -p PRINCIPAL -o FILE for one)
+
+Principal                                      Entry  KVNO  MKVNO  Enctypes     Salts      DN / status
+---------------------------------------------  -----  ----  -----  -----------  ---------  -----------
+severian@URTH.DOMAIN                           42     8     1      20,19,18,17  4,4,4,4    uid=severian,cn=users,cn=accounts,dc=urth,dc=domain
+HTTP/ubuntu-client.urth.domain@URTH.DOMAIN     108    1     1      20,19,18,17  4,4,4,4    krbprincipalname=HTTP/ubuntu-client.urth.domain@URTH.DOMAIN,cn=services,cn=accounts,dc=urth,dc=domain
