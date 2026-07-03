@@ -17,7 +17,7 @@ principals and rebuild keytabs that work with standard Kerberos tools such as
 - Decrypts `krbPrincipalKey` records with the realm `krbMKey` by using local
   MIT Kerberos KDB libraries.
 - Writes MIT FILE keytabs for one principal or for every keyed principal.
-- Writes optional redacted metadata sidecars that avoid raw key material.
+- Writes optional metadata
 
 ## Requirements
 
